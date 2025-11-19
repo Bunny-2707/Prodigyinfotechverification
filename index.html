@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Verify — Prodigy Infotech</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#2f54e6;
+    --deep-blue:#1e40af;
+    --muted:#6b7280;
+    --card:#ffffff;
+    --dark:#0b1016;
+    --green:#0f766e;
+    --radius:12px;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#f3f6fb;color:#0b1220;line-height:1.45}
+  /* Header with logo and menu icon */
+  .topbar{background:linear-gradient(180deg,#eef3ff, #f7fbff);padding:14px 18px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(15,23,42,0.04)}
+  .brand{display:flex;gap:12px;align-items:center}
+  .logo-wrap{width:170px;display:flex;gap:10px;align-items:center}
+  .logo-mark{width:40px;height:40px;border-radius:6px;background:linear-gradient(135deg,#bee3ff,#bcdfff);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--deep-blue);font-size:14px}
+  .brand h1{margin:0;font-size:16px;color:var(--deep-blue);letter-spacing:0.2px}
+  .menu{font-size:22px;opacity:0.7}
+  /* Hero / Verify banner */
+  .verify-banner{background:var(--blue);color:#fff;padding:32px 18px;text-align:center;font-weight:700;font-size:28px}
+  /* container */
+  .container{max-width:980px;margin:18px auto;padding:0 16px}
+  /* card */
+  .card{background:var(--card);border-radius:12px;padding:22px;box-shadow:0 8px 30px rgba(15,23,42,0.06);max-width:680px;margin: -60px auto 18px;position:relative}
+  .card .title{font-weight:700;font-size:20px;margin-bottom:14px}
+  .row{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid #f0f4fa}
+  .row:last-child{border-bottom:none}
+  .label{width:140px;color:var(--muted);font-weight:600}
+  .value{flex:1;color:#0b1220;font-weight:600}
+  .small{font-weight:500;color:var(--muted);font-size:13px}
+  /* footer */
+  .footer{background:#0f1724;color:#cbd5e1;padding:36px 18px;margin-top:40px}
+  .footer .wrap{max-width:980px;margin:0 auto;display:flex;gap:24px;align-items:flex-start}
+  .brand-block{flex:1}
+  .brand-block h3{margin:0 0 8px 0;color:#fff}
+  .col{width:200px}
+  .legal{margin-top:18px;border-top:1px solid rgba(255,255,255,0.04);padding-top:12px;color:#9aa4b2;font-size:13px}
+  /* responsive */
+  @media (max-width:880px){
+    .card{margin:-40px 12px 18px}
+    .label{width:120px}
+    .wrap{flex-direction:column}
+  }
+</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="logo-wrap">
+        <div class="logo-mark">PI</div>
+        <div>
+          <h1>PRODIGY<br><span style="font-weight:600;font-size:12px;color:var(--muted)">INFOTECH</span></h1>
+        </div>
+      </div>
+    </div>
+    <div class="menu">☰</div>
+  </div>
+
+  <div class="verify-banner">Verify</div>
+
+  <div class="container">
+    <div class="card" role="region" aria-label="Certificate Details">
+      <div class="title">Certificate Details</div>
+
+      <div class="row"><div class="label">CIN:</div><div class="value small">PIT/JUN25/00675</div></div>
+      <div class="row"><div class="label">Name:</div><div class="value">Mothukuru Bhaghiratha</div></div>
+      <div class="row"><div class="label">Internship Track:</div><div class="value small">Data Science</div></div>
+      <div class="row"><div class="label">College:</div><div class="value small">Dhananlakshmi Srinivasan University</div></div>
+      <div class="row"><div class="label">LoR:</div><div class="value">Yes</div></div>
+      <div class="row"><div class="label">Start Date:</div><div class="value small">01/06/2025</div></div>
+      <div class="row"><div class="label">End Date:</div><div class="value small">30/08/2025</div></div>
+      <div class="row"><div class="label">Issue Date:</div><div class="value small">06/09/2025</div></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="wrap">
+      <div class="brand-block">
+        <h3>PRODIGY INFOTECH</h3>
+        <p style="max-width:420px;margin:8px 0 0 0">An EdTech Startup built by a team of passionate educators and entrepreneurs who are committed to transforming the way people learn and grow.</p>
+      </div>
+
+      <div class="col">
+        <strong>About Us</strong>
+        <div style="margin-top:8px" class="small">Home<br>Features<br>About<br>FAQs</div>
+        <div style="margin-top:14px"><strong>Social</strong>
+          <div class="small" style="margin-top:8px">Instagram<br>LinkedIn<br>Telegram<br>Twitter</div>
+        </div>
+      </div>
+
+      <div class="col">
+        <strong>Our Services</strong>
+        <div class="small" style="margin-top:8px">Internships<br>Consulting</div>
+
+        <div style="margin-top:14px"><strong>Other Info</strong>
+          <div class="small" style="margin-top:8px">Address: Gandhi Nagar, Upper Worli, Worli, Mumbai - 400018</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="legal" style="max-width:980px;margin:18px auto 0">Privacy policy • Code of Conduct • Terms &amp; Conditions</div>
+  </div>
+
+</body>
+</html>
